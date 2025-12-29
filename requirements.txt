@@ -1,5 +1,38 @@
-fastapi==0.116.1
+# FastAPI and server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+
+# Pydantic for validation
+pydantic==2.10.5
+pydantic-settings==2.7.1
+
+# PDF processing
+pdfplumber==0.11.4
+PyPDF2==3.0.1
+
+# Data processing
+pandas==2.2.3
 openpyxl==3.1.5
-pandas==2.3.2
-python-multipart==0.0.5
-uvicorn==0.13.4
+
+# Logging
+python-json-logger==3.2.1
+
+# Security & Authentication
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-dotenv==1.0.1
+
+# Rate limiting
+slowapi==0.1.9
+
+# Testing
+pytest==8.3.4
+pytest-asyncio==0.24.0
+pytest-cov==6.0.0
+httpx==0.28.1
+
+# Code quality
+black==24.10.0
+flake8==7.1.1
+mypy==1.14.1
